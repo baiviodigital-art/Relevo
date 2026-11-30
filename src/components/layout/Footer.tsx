@@ -88,7 +88,13 @@ export function Footer() {
 
       <div className="border-t border-paper/10">
         <div className="container-x flex flex-col gap-4 py-6 text-xs text-paper/65 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Relevo · Proyecto en fase de validación. Datos fiscales pendientes de constitución.</p>
+          <p>
+            © {new Date().getFullYear()} Relevo · Proyecto en fase de validación. Datos fiscales pendientes de constitución. Fotografías provisionales:{" "}
+            <TLink href="/creditos" className="underline">
+              créditos
+            </TLink>
+            .
+          </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {legalNav.map((l) => (
               <li key={l.href}>

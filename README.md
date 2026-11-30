@@ -29,6 +29,7 @@ npm run dev                  # http://localhost:3000
 | `npm run build` / `npm start` | Compilación y servidor de producción |
 | `npm run typecheck` | TypeScript sin emitir |
 | `npm run lint` | ESLint (config de Next) |
+| `npm run photos` | Descarga las fotos provisionales de Unsplash a `public/images/` |
 | `npm test` | Pruebas unitarias (`node --test`): validación, anti-spam, integridad del catálogo |
 | `npm run test:smoke` | Recorre todas las rutas contra un servidor en marcha (`BASE_URL`, por defecto `http://localhost:3000`) |
 

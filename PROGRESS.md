@@ -1,6 +1,6 @@
 # PROGRESS · Relevo
 
-Última actualización: 2026-11-18
+Última actualización: 2026-11-30
 
 ## Fases
 | Fase | Estado |
@@ -35,9 +35,9 @@
 - **No verificado**: envío real de correo (no hay claves de Resend), rendimiento Lighthouse/Core Web Vitals, lectores de pantalla reales, Safari/iOS.
 
 ## Bloqueos y riesgos
-1. **Sin fotografías reales.** El contenedor de desarrollo no tiene acceso a bancos de imágenes y el proyecto no dispone de fotos con derechos.
-   Se usan composiciones SVG de marca (`SceneArt`) sustituibles con `src`. La maqueta de referencia usa fotografía arquitectónica:
-   **hace falta una sesión de fotos o un banco con licencia** para alcanzar ese nivel visual.
+1. **Fotografías provisionales de Unsplash** (2026-11-30, a petición de Pablo): 9 fotos en `src/data/photos.ts`, listadas en `/creditos`.
+   `npm run photos` las descarga a `public/images/`; si no están en local se piden a Unsplash y, si falla, queda la composición SVG.
+   No muestran viviendas reales de Relevo: **sustituir por fotografía propia** antes del lanzamiento.
 2. Datos de contacto, redes y dominio no definidos → accesos ocultos hasta configurarlos.
 3. Textos legales son borradores con [PENDIENTE]; requieren revisión profesional y datos de la sociedad.
 4. Equipo fundador: nombres tomados de la portada de SegmentacionClientes.pdf, sin cargos. Confirmar que pueden publicarse.

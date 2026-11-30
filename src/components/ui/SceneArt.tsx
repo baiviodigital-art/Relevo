@@ -1,5 +1,20 @@
 import Image from "next/image";
 import type { Scene } from "@/data/services";
+import { PhotoLayer } from "./PhotoLayer";
+
+/** Escena → foto provisional (ver src/data/photos.ts). */
+const sceneToPhoto: Record<string, string> = {
+  hero: "hero",
+  apartment: "limpieza",
+  tools: "mantenimiento",
+  keys: "checkin",
+  linen: "lavanderia",
+  supplies: "reposicion",
+  pool: "piscina",
+  pack: "pack",
+  villa: "pack",
+  dunes: "costa",
+};
 
 /**
  * Composición arquitectónica en SVG que ocupa el lugar de una fotografía.
@@ -45,11 +60,11 @@ export function SceneArt({ scene, src, alt, className = "", priority, sizes = "(
         viewBox="0 0 400 500"
         preserveAspectRatio="xMidYMid slice"
         className="absolute inset-0 h-full w-full"
-        role="img"
-        aria-label={alt}
+        aria-hidden
       >
         {renderScene(scene)}
       </svg>
+      {sceneToPhoto[scene] && <PhotoLayer photoKey={sceneToPhoto[scene]} alt={alt || undefined} priority={priority} />}
     </div>
   );
 }

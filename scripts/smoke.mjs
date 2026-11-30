@@ -5,7 +5,7 @@ const routes = [
   "/", "/catalogo", "/catalogo?categoria=limpieza", "/catalogo/pack-cambio-huesped", "/como-funciona", "/quienes-somos",
   "/contacto", "/profesionales", "/faq", "/carrito", "/checkout", "/pedido/confirmacion", "/login", "/registro", "/mi-cuenta",
   "/legal/aviso-legal", "/legal/privacidad", "/legal/cookies", "/legal/condiciones", "/legal/cancelacion",
-  "/sitemap.xml", "/robots.txt", "/opengraph-image",
+  "/creditos", "/sitemap.xml", "/robots.txt", "/opengraph-image",
 ];
 let failed = 0;
 for (const r of routes) {

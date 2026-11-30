@@ -1,0 +1,10 @@
+{
+  "name": "Relevo",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Relevo (prototipo)", "onAutoForward": "openBrowser" }
+  },
+  "postCreateCommand": "npm install && npm run photos && npm run build",
+  "postAttachCommand": "npm start -- -p 3000"
+}
